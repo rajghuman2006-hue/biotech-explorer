@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.ua/intermediate/
+.DS_Store
+*.log
+*.tsbuildinfo

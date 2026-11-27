@@ -1,0 +1,840 @@
+{
+  "version": "1.0.0",
+  "kind": "knowledge",
+  "project": {
+    "name": "BioScope — Biotech From Zero",
+    "languages": [
+      "Biology",
+      "Biotechnology",
+      "Genetics"
+    ],
+    "frameworks": [
+      "Understand-Anything",
+      "Three.js",
+      "React Flow"
+    ],
+    "description": "Interactive beginner-friendly biotechnology notes, 3D variable labs, and connected concept graph.",
+    "analyzedAt": "2026-11-27T14:12:46.712Z",
+    "gitCommitHash": ""
+  },
+  "nodes": [
+    {
+      "id": "article:biotech-applications",
+      "type": "article",
+      "name": "Biotech Applications",
+      "filePath": "biotech-applications.md",
+      "summary": "Combining Genes, Genetic Modification, CRISPR & molecular tools, and Genetic Recombination unlocks life-saving medicines, resilient food, and greener industries:",
+      "tags": [],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "Genes",
+          "Genetic Modification",
+          "How We Modify Genes",
+          "Genetic Recombination"
+        ],
+        "content": "---\ntitle: Biotech Applications\ncategory: Real-World Impact\ncomplexity: simple\n---\n\n# Biotech Applications\n\nCombining [[Genes]], [[Genetic Modification]], [[How We Modify Genes|CRISPR & molecular tools]], and [[Genetic Recombination]] unlocks life-saving medicines, resilient food, and greener industries:\n\n- **Medicine**: Bacteria carrying recombinant human insulin genes produce pure insulin safely; **CAR-T** equips immune cells to recognize cancer; **CRISPR** therapies reactivate protective fetal hemoglobin in sickle cell disease.\n- **Agriculture & Food**: **Golden Rice** produces beta-carotene (Vitamin A precursor); **Bt crops** use a natural *Bacillus thuringiensis* protein to fend off specific pests; fermentation yeast makes animal-free cheese enzymes (chymosin).\n- **Research & Environment**: Jellyfish **GFP** lights up live cellular processes under microscopes; engineered microbes help clean oil spills and industrial waste (**bioremediation**).\n\n## Keywords\n- **Recombinant Insulin**: Human insulin grown inside engineered *E. coli* or yeast instead of extracted from animal organs.\n- **CAR-T Cell Therapy**: Patient T-cells engineered with a synthetic Chimeric Antigen Receptor gene to target tumor cells.\n- **Golden Rice**: Vitamin-A-enriched rice engineered with beta-carotene pathway enzymes.\n- **Bt Crops**: Crops producing *Bacillus thuringiensis* Cry proteins targeting specific insect larvae.\n- **GFP (Green Fluorescent Protein)**: Glow marker from *Aequorea victoria* jellyfish used to track gene expression in real time.\n- **Bioremediation**: Deploying biological organisms to break down pollutants safely.\n",
+        "backlinks": []
+      }
+    },
+    {
+      "id": "article:cells",
+      "type": "article",
+      "name": "Cells",
+      "filePath": "cells.md",
+      "summary": "Every living thing — bacteria, mushrooms, oak trees, and your friend — is built from tiny, self-contained rooms called cells. A single cell takes in nutrients, releases energy, reads instructio...",
+      "tags": [
+        "cellular foundations"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "Nucleus",
+          "Nucleus",
+          "Genes"
+        ],
+        "category": "Cellular Foundations",
+        "content": "---\ntitle: Cells\ncategory: Cellular Foundations\ncomplexity: simple\n---\n\n# Cells\n\nEvery living thing — bacteria, mushrooms, oak trees, and your friend — is built from tiny, self-contained rooms called **cells**. A single cell takes in nutrients, releases energy, reads instructions, and divides to make new cells.\n\nLife uses two major cell floor plans:\n- **Prokaryotes** (like bacteria) keep everything in one open room with circular DNA floating in a central zone plus small bonus DNA rings called **plasmids**.\n- **Eukaryotes** (like human, plant, and yeast cells) separate tasks into dedicated rooms (**organelles**), locking their master DNA inside a [[Nucleus]].\n\n## Keywords\n- **Cell**: Smallest functional unit of life capable of metabolism and reproduction.\n- **Cell Membrane**: Flexible phospholipid bilayer controlling what enters and leaves the cell.\n- **Cytoplasm**: Jelly-like fluid filling the cell where chemical reactions take place.\n- **Prokaryote**: Single-celled organism without a membrane-bound nucleus (e.g., *E. coli*).\n- **Eukaryote**: Cell with a true [[Nucleus]] and membrane-wrapped organelles.\n- **Ribosome**: Molecular protein-printer present in all cells that builds proteins from [[Genes|gene]] copies.\n",
+        "backlinks": [
+          "article:genetic-modification",
+          "article:how-we-modify-genes",
+          "article:nucleus"
+        ]
+      }
+    },
+    {
+      "id": "article:chromosomes",
+      "type": "article",
+      "name": "Chromosomes",
+      "filePath": "chromosomes.md",
+      "summary": "If you stretched out all the DNA inside a single human Nucleus, it would measure roughly 2 meters (6.5 feet) long — packed inside a space 10 times narrower than a hair! To prevent impossibl...",
+      "tags": [
+        "genetic blueprint"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "Nucleus",
+          "Genes",
+          "Genes"
+        ],
+        "category": "Genetic Blueprint",
+        "content": "---\ntitle: Chromosomes\ncategory: Genetic Blueprint\ncomplexity: moderate\n---\n\n# Chromosomes\n\nIf you stretched out all the DNA inside a single human [[Nucleus]], it would measure roughly **2 meters (6.5 feet)** long — packed inside a space 10 times narrower than a hair! To prevent impossible tangles, cells wind DNA around **histone** protein spools and coil it tightly into **chromosomes**.\n\nMost human body cells carry **46 chromosomes** (23 pairs: one set from each parent). During everyday life, DNA stays loosely unpacked as **chromatin** so [[Genes]] can be read; right before a cell divides, it condenses into famous X-shaped packages.\n\n## Keywords\n- **DNA (Deoxyribonucleic Acid)**: Double-helix chemical polymer storing genetic code with four bases (A, T, G, C).\n- **Histone**: Protein spools that wrap DNA ~1.65 turns per octamer to form nucleosomes.\n- **Chromatin**: Loosely packed DNA + histone complex active during normal cell work.\n- **Chromosome**: Tightly organized DNA strand carrying hundreds or thousands of [[Genes]].\n- **Centromere**: Pinched waist connecting identical duplicated sister chromatids before division.\n- **Locus**: Specific physical position (address) of a gene along a chromosome.\n",
+        "backlinks": [
+          "article:genes",
+          "article:genetic-recombination"
+        ]
+      }
+    },
+    {
+      "id": "article:genes",
+      "type": "article",
+      "name": "Genes",
+      "filePath": "genes.md",
+      "summary": "If Chromosomes are library volumes, a gene is one specific recipe inside the book. Every gene is written using four chemical bases: A pairs with T (2 hydrogen bonds), and G pair...",
+      "tags": [
+        "genetic blueprint"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "Chromosomes",
+          "Nucleus"
+        ],
+        "category": "Genetic Blueprint",
+        "content": "---\ntitle: Genes\ncategory: Genetic Blueprint\ncomplexity: moderate\n---\n\n# Genes\n\nIf [[Chromosomes]] are library volumes, a **gene** is one specific recipe inside the book. Every gene is written using four chemical bases: **A** pairs with **T** (2 hydrogen bonds), and **G** pairs with **C** (3 hydrogen bonds).\n\nCells read a gene in three-letter words called **codons**. First, **transcription** copies the DNA recipe into mRNA inside the [[Nucleus]] (or cytoplasm in bacteria). Next, **translation** happens at ribosomes, linking amino acids step-by-step into a folded protein that performs real work.\n\n## Keywords\n- **Gene**: Stretch of DNA encoding a functional protein or functional RNA molecule.\n- **Base Pair (A-T / G-C)**: Complementary chemical rungs holding the two DNA strands together.\n- **Codon**: Three-letter nucleotide triplet specifying one amino acid (e.g., `AUG` = Start / Methionine).\n- **Promoter**: DNA landing strip right before a gene acting like a dimmer switch for transcription.\n- **Transcription**: Enzyme-driven copying of DNA into single-stranded mRNA (using U instead of T).\n- **Translation**: Decoding mRNA codons at a ribosome to assemble a chain of amino acids into a protein.\n",
+        "backlinks": [
+          "article:biotech-applications",
+          "article:cells",
+          "article:chromosomes",
+          "article:chromosomes",
+          "article:genetic-modification",
+          "article:genetic-recombination",
+          "article:nucleus"
+        ]
+      }
+    },
+    {
+      "id": "article:genetic-modification",
+      "type": "article",
+      "name": "Genetic Modification",
+      "filePath": "genetic-modification.md",
+      "summary": "For thousands of years, farmers improved crops through slow trial-and-error selective breeding. Genetic modification lets scientists directly update specific Genes inside Cells — turnin...",
+      "tags": [],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "Genes",
+          "Cells",
+          "How We Modify Genes",
+          "Genetic Recombination"
+        ],
+        "content": "---\ntitle: Genetic Modification\ncategory: Engineering DNA\ncomplexity: moderate\n---\n\n# Genetic Modification\n\nFor thousands of years, farmers improved crops through slow trial-and-error selective breeding. **Genetic modification** lets scientists directly update specific [[Genes]] inside [[Cells]] — turning a gene on, quieting an unwanted gene, or adding a helpful gene from another organism.\n\nBecause DNA uses the same universal four-letter code (`A, T, G, C`) across bacteria, plants, jellyfish, and humans, a bacterial cell can read a human recipe if given the right promoter!\n\n## Keywords\n- **Genetic Modification (Genetic Engineering)**: Direct, intentional alteration of an organism's DNA using biotechnology.\n- **GMO (Genetically Modified Organism)**: Organism whose genome was intentionally changed using molecular tools rather than traditional breeding.\n- **Gene Knockout**: Disabling a specific gene to block a faulty product or test what that gene does.\n- **Transgenic**: An organism carrying a useful gene transferred from a different species.\n- **Gene Expression**: Whether a gene is actively turned on to make mRNA and protein.\n\nSee [[How We Modify Genes]] and [[Genetic Recombination]] for how these edits are built.\n",
+        "backlinks": []
+      }
+    },
+    {
+      "id": "article:genetic-recombination",
+      "type": "article",
+      "name": "Genetic Recombination",
+      "filePath": "genetic-recombination.md",
+      "summary": "Genetic recombination means mixing and re-joining DNA strands to form new gene combinations. Nature performs it constantly during crossing over in meiosis, where paired maternal and paterna...",
+      "tags": [],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "Chromosomes",
+          "How We Modify Genes",
+          "Genes"
+        ],
+        "content": "---\ntitle: Genetic Recombination\ncategory: Engineering DNA\ncomplexity: moderate\n---\n\n# Genetic Recombination\n\n**Genetic recombination** means mixing and re-joining DNA strands to form new gene combinations. Nature performs it constantly during **crossing over** in meiosis, where paired maternal and paternal [[Chromosomes]] trade matching segments so offspring inherit fresh combinations.\n\nIn biotechnology, scientists perform engineered recombination (**Recombinant DNA**) by splicing a desired gene (like human insulin) into a bacterial **plasmid** using [[How We Modify Genes|molecular scissors and ligase]], then introducing that plasmid into bacteria via **transformation**.\n\n## Keywords\n- **Genetic Recombination**: Joining or swapping DNA segments to generate new combinations of [[Genes]].\n- **Crossing Over (Homologous Recombination)**: Natural swap of matching chromosome arms during sperm/egg formation (meiosis).\n- **Recombinant DNA (rDNA)**: Lab-built DNA uniting genetic sequences from two different organisms.\n- **Plasmid**: Small circular DNA loop in bacteria that replicates independently from main chromosomal DNA.\n- **Transformation**: Uptake of external plasmid DNA by a bacterial cell (via heat shock or electroporation).\n- **Selectable Marker**: Helper tag on a plasmid allowing researchers to identify cells that successfully absorbed it.\n",
+        "backlinks": []
+      }
+    },
+    {
+      "id": "article:how-we-modify-genes",
+      "type": "article",
+      "name": "How We Modify Genes",
+      "filePath": "how-we-modify-genes.md",
+      "summary": "Since DNA is only 2 nanometers wide, biologists rely on microscopic biological tools discovered in bacteria and viruses:",
+      "tags": [],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "Cells"
+        ],
+        "content": "---\ntitle: How We Modify Genes\ncategory: Engineering DNA\ncomplexity: complex\n---\n\n# How We Modify Genes\n\nSince DNA is only **2 nanometers** wide, biologists rely on microscopic biological tools discovered in bacteria and viruses:\n\n1. **Restriction Enzymes + DNA Ligase**: Natural bacterial scissors recognize exact sequences (like `GAATTC` for *EcoRI*) and cut DNA, leaving sticky overhangs. **DNA Ligase** glues matching ends back together.\n2. **CRISPR-Cas9**: A programmable GPS-and-scissors system. A 20-letter **Guide RNA (gRNA)** guides the **Cas9** protein to an exact target sitting beside a short **PAM** tag (`NGG`). Once Cas9 cuts both strands, the cell repairs the break using either **NHEJ** (quick patch -> knockout) or **HDR** (donor template -> precision paste).\n3. **Delivery Vectors**: Engineered circular **Plasmids**, harmless viral vectors, *Agrobacterium*, or electric pulses (**electroporation**) carry edits into [[Cells]].\n\n## Keywords\n- **Restriction Enzyme**: Bacterial enzyme cutting DNA at specific palindromic sequences.\n- **DNA Ligase**: Enzyme sealing sugar-phosphate DNA backbones together.\n- **CRISPR-Cas9**: Programmable genome-editing complex using RNA guidance plus Cas9 DNA cutting.\n- **Guide RNA (gRNA)**: Short RNA sequence acting as GPS coordinates for Cas9.\n- **PAM Sequence**: Required short DNA tag (e.g., `5'-NGG-3'` for *Sp*Cas9) next to the target site.\n- **NHEJ (Non-Homologous End Joining)**: Fast repair pathway that often creates small indels to knock out a gene.\n- **HDR (Homology-Directed Repair)**: Template-guided repair allowing accurate gene insertion or typo correction.\n- **Vector**: Carrier vehicle (plasmid or modified virus) transporting genetic instructions into a cell.\n",
+        "backlinks": []
+      }
+    },
+    {
+      "id": "article:nucleus",
+      "type": "article",
+      "name": "Nucleus",
+      "filePath": "nucleus.md",
+      "summary": "Inside eukaryotic Cells, the nucleus works like a locked vault holding the master instruction library. Instead of letting fragile master DNA wander into the busy cytoplasm where enzymes cou...",
+      "tags": [
+        "cellular foundations"
+      ],
+      "complexity": "simple",
+      "knowledgeMeta": {
+        "wikilinks": [
+          "Cells",
+          "Genes"
+        ],
+        "category": "Cellular Foundations",
+        "content": "---\ntitle: Nucleus\ncategory: Cellular Foundations\ncomplexity: simple\n---\n\n# Nucleus\n\nInside eukaryotic [[Cells]], the **nucleus** works like a locked vault holding the master instruction library. Instead of letting fragile master DNA wander into the busy cytoplasm where enzymes could damage it, the cell keeps DNA safely inside the **nuclear envelope**.\n\nWhen the cell needs to build a protein, it copies just one recipe from a [[Genes|gene]] into a disposable **mRNA** note and sends that copy out through guarded **nuclear pores** to nearby ribosomes.\n\n## Keywords\n- **Nucleus**: Membrane-wrapped vault storing eukaryotic DNA (typically 5–10 micrometers wide).\n- **Nuclear Envelope**: Double lipid membrane separating DNA from the cytoplasm.\n- **Nuclear Pore**: Gatekeeper protein channels regulating RNA export and protein import.\n- **Nucleolus**: Dense inner hub inside the nucleus that assembles ribosome subunits.\n- **mRNA (Messenger RNA)**: Temporary single-stranded transcript carrying one recipe out to ribosomes.\n",
+        "backlinks": [
+          "article:cells",
+          "article:cells",
+          "article:chromosomes",
+          "article:genes"
+        ]
+      }
+    },
+    {
+      "id": "topic:cellular-foundations",
+      "type": "topic",
+      "name": "Cellular Foundations",
+      "summary": "Category from index: Cellular Foundations (2 articles)",
+      "tags": [
+        "category"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "topic:genetic-blueprint",
+      "type": "topic",
+      "name": "Genetic Blueprint",
+      "summary": "Category from index: Genetic Blueprint (2 articles)",
+      "tags": [
+        "category"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "topic:engineering-dna",
+      "type": "topic",
+      "name": "Engineering DNA",
+      "summary": "Category from index: Engineering DNA (3 articles)",
+      "tags": [
+        "category"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "topic:real-world-impact",
+      "type": "topic",
+      "name": "Real-World Impact",
+      "summary": "Category from index: Real-World Impact (1 articles)",
+      "tags": [
+        "category"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:dna",
+      "type": "entity",
+      "name": "DNA (Double Helix)",
+      "summary": "Two-stranded chemical molecule storing instructions with A-T and G-C base pairs.",
+      "tags": [
+        "blueprint",
+        "double-helix",
+        "A-T",
+        "G-C"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:mrna",
+      "type": "entity",
+      "name": "mRNA Messenger",
+      "summary": "Disposable single-strand copy of one gene sent from the nucleus to ribosomes.",
+      "tags": [
+        "transcription",
+        "codon",
+        "messenger"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:ribosome",
+      "type": "entity",
+      "name": "Ribosome",
+      "summary": "Protein-printing nanomachine that translates mRNA codons into amino acid chains.",
+      "tags": [
+        "translation",
+        "protein",
+        "organelle"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:histone",
+      "type": "entity",
+      "name": "Histone Spools",
+      "summary": "Protein bobbins that wrap 2 meters of DNA into compact nucleosomes.",
+      "tags": [
+        "packaging",
+        "nucleosome",
+        "chromatin"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "entity:crispr-cas9",
+      "type": "entity",
+      "name": "CRISPR-Cas9",
+      "summary": "Programmable Guide RNA + Cas9 molecular scissors targeting DNA beside a PAM tag.",
+      "tags": [
+        "gene-editing",
+        "gRNA",
+        "PAM",
+        "DSB"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "entity:restriction-ligase",
+      "type": "entity",
+      "name": "Restriction Enzyme & Ligase",
+      "summary": "Classic molecular scissors (EcoRI) and glue (DNA ligase) for cut-and-paste DNA.",
+      "tags": [
+        "sticky-ends",
+        "cloning",
+        "cut-paste"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "entity:plasmid",
+      "type": "entity",
+      "name": "Bacterial Plasmid",
+      "summary": "Circular DNA ring replicating independently inside bacteria — core biotech vector.",
+      "tags": [
+        "vector",
+        "rDNA",
+        "transformation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "entity:crossing-over",
+      "type": "entity",
+      "name": "Meiotic Crossing Over",
+      "summary": "Natural homologous recombination shuffling parent chromosomes in egg/sperm cells.",
+      "tags": [
+        "meiosis",
+        "variation",
+        "natural"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "entity:insulin",
+      "type": "entity",
+      "name": "Recombinant Insulin",
+      "summary": "Human insulin manufactured inside engineered bacteria/yeast for diabetes care.",
+      "tags": [
+        "medicine",
+        "humulin",
+        "bio-factory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:golden-rice",
+      "type": "entity",
+      "name": "Golden Rice & Bt Crops",
+      "summary": "Engineered crops fighting Vitamin A deficiency and reducing chemical pesticide sprays.",
+      "tags": [
+        "agriculture",
+        "nutrition",
+        "pest-shield"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "entity:gfp",
+      "type": "entity",
+      "name": "GFP Glow Marker",
+      "summary": "Jellyfish fluorescent protein turning live cellular gene activity visibly green.",
+      "tags": [
+        "research",
+        "fluorescence",
+        "biosensor"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "claim:universal-code",
+      "type": "claim",
+      "name": "Universal Genetic Code",
+      "summary": "Bacteria, plants, jellyfish, and humans share the same A-T-G-C codon language.",
+      "tags": [
+        "core-principle",
+        "biotech"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "article:biotech-applications",
+      "target": "article:genes",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:cells",
+      "target": "article:nucleus",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:cells",
+      "target": "article:genes",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:chromosomes",
+      "target": "article:nucleus",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:chromosomes",
+      "target": "article:genes",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:genes",
+      "target": "article:chromosomes",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:genes",
+      "target": "article:nucleus",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:genetic-modification",
+      "target": "article:genes",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:genetic-modification",
+      "target": "article:cells",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:genetic-recombination",
+      "target": "article:chromosomes",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:genetic-recombination",
+      "target": "article:genes",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:how-we-modify-genes",
+      "target": "article:cells",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:nucleus",
+      "target": "article:cells",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:nucleus",
+      "target": "article:genes",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "article:cells",
+      "target": "topic:cellular-foundations",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:nucleus",
+      "target": "topic:cellular-foundations",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:chromosomes",
+      "target": "topic:genetic-blueprint",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:genes",
+      "target": "topic:genetic-blueprint",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:cells",
+      "target": "article:nucleus",
+      "type": "contains",
+      "direction": "forward",
+      "description": "Eukaryotic cells house a protective nucleus vault",
+      "weight": 0.95
+    },
+    {
+      "source": "article:nucleus",
+      "target": "article:chromosomes",
+      "type": "contains",
+      "direction": "forward",
+      "description": "Nucleus safely organizes chromatin and chromosomes",
+      "weight": 0.95
+    },
+    {
+      "source": "article:chromosomes",
+      "target": "article:genes",
+      "type": "contains",
+      "direction": "forward",
+      "description": "Chromosomes hold hundreds to thousands of gene recipes",
+      "weight": 0.95
+    },
+    {
+      "source": "article:genes",
+      "target": "article:genetic-modification",
+      "type": "builds_on",
+      "direction": "forward",
+      "description": "Understanding gene parts makes targeted editing possible",
+      "weight": 0.9
+    },
+    {
+      "source": "article:genetic-modification",
+      "target": "article:how-we-modify-genes",
+      "type": "builds_on",
+      "direction": "forward",
+      "description": "Implemented using CRISPR-Cas9, restriction enzymes, and vectors",
+      "weight": 0.95
+    },
+    {
+      "source": "article:how-we-modify-genes",
+      "target": "article:genetic-recombination",
+      "type": "related",
+      "direction": "bidirectional",
+      "description": "Both rely on cutting, pairing, and sealing DNA strands",
+      "weight": 0.85
+    },
+    {
+      "source": "article:genetic-recombination",
+      "target": "article:biotech-applications",
+      "type": "builds_on",
+      "direction": "forward",
+      "description": "Recombinant plasmids power bio-factories in medicine and crops",
+      "weight": 0.95
+    },
+    {
+      "source": "article:how-we-modify-genes",
+      "target": "article:biotech-applications",
+      "type": "builds_on",
+      "direction": "forward",
+      "description": "CRISPR edits power therapies like sickle-cell treatment",
+      "weight": 0.9
+    },
+    {
+      "source": "entity:dna",
+      "target": "article:genes",
+      "type": "exemplifies",
+      "direction": "forward",
+      "description": "Genes are functional segments along DNA",
+      "weight": 0.9
+    },
+    {
+      "source": "entity:histone",
+      "target": "article:chromosomes",
+      "type": "builds_on",
+      "direction": "forward",
+      "description": "Histones coil DNA tightly into chromosomes",
+      "weight": 0.9
+    },
+    {
+      "source": "entity:mrna",
+      "target": "article:nucleus",
+      "type": "transforms",
+      "direction": "forward",
+      "description": "Leaves nuclear pores carrying single-gene transcripts",
+      "weight": 0.85
+    },
+    {
+      "source": "entity:mrna",
+      "target": "entity:ribosome",
+      "type": "calls",
+      "direction": "forward",
+      "description": "Ribosomes translate mRNA codons into proteins",
+      "weight": 0.9
+    },
+    {
+      "source": "entity:crispr-cas9",
+      "target": "article:how-we-modify-genes",
+      "type": "exemplifies",
+      "direction": "forward",
+      "description": "Programmable Guide RNA + Cas9 editing complex",
+      "weight": 0.95
+    },
+    {
+      "source": "entity:restriction-ligase",
+      "target": "article:how-we-modify-genes",
+      "type": "exemplifies",
+      "direction": "forward",
+      "description": "Sticky-end DNA cutting and backbone ligation",
+      "weight": 0.85
+    },
+    {
+      "source": "entity:plasmid",
+      "target": "article:genetic-recombination",
+      "type": "exemplifies",
+      "direction": "forward",
+      "description": "Circular DNA carrier for recombinant genes",
+      "weight": 0.9
+    },
+    {
+      "source": "entity:crossing-over",
+      "target": "article:genetic-recombination",
+      "type": "exemplifies",
+      "direction": "forward",
+      "description": "Natural chromosomal swap during meiosis",
+      "weight": 0.85
+    },
+    {
+      "source": "entity:insulin",
+      "target": "article:biotech-applications",
+      "type": "exemplifies",
+      "direction": "forward",
+      "description": "First landmark recombinant medicine",
+      "weight": 0.9
+    },
+    {
+      "source": "entity:golden-rice",
+      "target": "article:biotech-applications",
+      "type": "exemplifies",
+      "direction": "forward",
+      "description": "Agricultural biofortification and pest resistance",
+      "weight": 0.85
+    },
+    {
+      "source": "entity:gfp",
+      "target": "article:biotech-applications",
+      "type": "exemplifies",
+      "direction": "forward",
+      "description": "Visual fluorescent reporter in live biology",
+      "weight": 0.85
+    },
+    {
+      "source": "claim:universal-code",
+      "target": "article:genetic-modification",
+      "type": "cites",
+      "direction": "forward",
+      "description": "Explains why cross-species genes can be read by microbes",
+      "weight": 0.9
+    },
+    {
+      "source": "article:genetic-modification",
+      "target": "topic:engineering-dna",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:how-we-modify-genes",
+      "target": "topic:engineering-dna",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:genetic-recombination",
+      "target": "topic:engineering-dna",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "article:biotech-applications",
+      "target": "topic:real-world-impact",
+      "type": "categorized_under",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:cellular-foundations",
+      "name": "Cellular Foundations",
+      "description": "Cells, nucleus vault, nuclear pores, mRNA export, and ribosomes.",
+      "nodeIds": [
+        "article:cells",
+        "article:nucleus",
+        "topic:cellular-foundations",
+        "entity:mrna",
+        "entity:ribosome"
+      ]
+    },
+    {
+      "id": "layer:genetic-blueprint",
+      "name": "Genetic Blueprint",
+      "description": "DNA double helix, histone spools, chromosomes, and genes.",
+      "nodeIds": [
+        "article:chromosomes",
+        "article:genes",
+        "topic:genetic-blueprint",
+        "entity:dna",
+        "entity:histone"
+      ]
+    },
+    {
+      "id": "layer:engineering-dna",
+      "name": "Engineering DNA",
+      "description": "Genetic modification, CRISPR-Cas9, restriction enzymes, plasmids, and recombination.",
+      "nodeIds": [
+        "article:genetic-modification",
+        "article:how-we-modify-genes",
+        "article:genetic-recombination",
+        "topic:engineering-dna",
+        "entity:crispr-cas9",
+        "entity:restriction-ligase",
+        "entity:plasmid",
+        "entity:crossing-over",
+        "claim:universal-code"
+      ]
+    },
+    {
+      "id": "layer:real-world-impact",
+      "name": "Real-World Impact",
+      "description": "Recombinant insulin, Golden Rice, Bt crops, GFP glow, and bioremediation.",
+      "nodeIds": [
+        "article:biotech-applications",
+        "topic:real-world-impact",
+        "entity:insulin",
+        "entity:golden-rice",
+        "entity:gfp"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "1. Cells — The Living Rooms",
+      "description": "Start at zero: every organism is built from microscopic cells. Compare open-plan bacteria (prokaryotes) with compartmentalized human/plant cells (eukaryotes).",
+      "nodeIds": [
+        "article:cells",
+        "entity:ribosome"
+      ],
+      "languageLesson": "Keywords: Cell, Cell Membrane, Cytoplasm, Prokaryote, Eukaryote, Ribosome."
+    },
+    {
+      "order": 2,
+      "title": "2. Nucleus — The Blueprint Vault",
+      "description": "Inside eukaryotic cells, fragile master DNA stays safely inside the nuclear envelope while disposable mRNA copies exit through nuclear pores.",
+      "nodeIds": [
+        "article:nucleus",
+        "entity:mrna"
+      ],
+      "languageLesson": "Keywords: Nucleus, Nuclear Envelope, Nuclear Pore, Nucleolus, mRNA."
+    },
+    {
+      "order": 3,
+      "title": "3. Chromosomes — Spooled DNA Books",
+      "description": "Roughly 2 meters of DNA fit inside a 6-micrometer nucleus by wrapping tightly around histone spools into 46 organized chromosomes.",
+      "nodeIds": [
+        "article:chromosomes",
+        "entity:histone",
+        "entity:dna"
+      ],
+      "languageLesson": "Keywords: DNA, Histone, Chromatin, Chromosome, Centromere, Locus."
+    },
+    {
+      "order": 4,
+      "title": "4. Genes — Recipes Written in A-T-G-C",
+      "description": "Each gene is a DNA recipe read in 3-letter codons. Transcription copies DNA to mRNA, and translation turns mRNA into functional proteins.",
+      "nodeIds": [
+        "article:genes",
+        "entity:dna",
+        "entity:mrna",
+        "entity:ribosome"
+      ],
+      "languageLesson": "Keywords: Gene, Base Pair, Codon, Promoter, Transcription, Translation."
+    },
+    {
+      "order": 5,
+      "title": "5. Genetic Modification — Purposeful Editing",
+      "description": "Because all life shares the same genetic alphabet, scientists can directly switch off faulty genes or add helpful new recipes.",
+      "nodeIds": [
+        "article:genetic-modification",
+        "claim:universal-code"
+      ],
+      "languageLesson": "Keywords: Genetic Modification, GMO, Gene Knockout, Transgenic, Gene Expression."
+    },
+    {
+      "order": 6,
+      "title": "6. How We Modify Genes — CRISPR & Scissors",
+      "description": "Meet the toolkit: Restriction Enzymes + Ligase cut and glue DNA; CRISPR-Cas9 uses Guide RNA GPS and a PAM tag to edit exact DNA letters.",
+      "nodeIds": [
+        "article:how-we-modify-genes",
+        "entity:crispr-cas9",
+        "entity:restriction-ligase"
+      ],
+      "languageLesson": "Keywords: Restriction Enzyme, DNA Ligase, CRISPR-Cas9, Guide RNA, PAM, NHEJ, HDR, Vector."
+    },
+    {
+      "order": 7,
+      "title": "7. Genetic Recombination — Mixing DNA",
+      "description": "Nature shuffles chromosomes during meiosis (crossing over), while scientists splice genes into bacterial plasmids to build recombinant DNA.",
+      "nodeIds": [
+        "article:genetic-recombination",
+        "entity:plasmid",
+        "entity:crossing-over"
+      ],
+      "languageLesson": "Keywords: Genetic Recombination, Crossing Over, Recombinant DNA, Plasmid, Transformation."
+    },
+    {
+      "order": 8,
+      "title": "8. Real-World Biotech Superpowers",
+      "description": "See how edited cells produce human insulin, treat sickle cell disease, boost vitamin A in Golden Rice, glow green with GFP, and clean pollutants.",
+      "nodeIds": [
+        "article:biotech-applications",
+        "entity:insulin",
+        "entity:golden-rice",
+        "entity:gfp"
+      ],
+      "languageLesson": "Keywords: Recombinant Insulin, CAR-T, Golden Rice, Bt Crops, GFP, Bioremediation."
+    }
+  ]
+}
